@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/* BuildSignal design tokens — warm neutral canvas, deep navy ink, restrained status colors. */
+@theme {
+  --font-sans: "Inter", "SF Pro Text", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+
+  --color-canvas: #f6f4ef;
+  --color-surface: #ffffff;
+  --color-surface-2: #faf8f4;
+  --color-line: #e5e1d8;
+  --color-line-strong: #d3cec2;
+  --color-ink: #16233b;
+  --color-ink-2: #46516a;
+  --color-ink-3: #77808f;
+  --color-navy: #16233b;
+  --color-navy-2: #1f3150;
+  --color-accent: #23507f;
+  --color-accent-soft: #e6eef7;
+
+  --color-ready: #2f7d4f;
+  --color-ready-bg: #e7f2ea;
+  --color-risk: #b7801a;
+  --color-risk-bg: #fbf2dd;
+  --color-review: #b9592d;
+  --color-review-bg: #fbeae2;
+  --color-blocked: #b23a3d;
+  --color-blocked-bg: #f8e4e3;
+  --color-info: #5b6577;
+  --color-info-bg: #eef0f3;
+}
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body {
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    font-feature-settings: "tnum" 1, "cv11" 1;
+  }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; border-radius: 4px; }
+  table { font-variant-numeric: tabular-nums; }
+}
+
+@layer components {
+  .card { @apply rounded-lg border border-line bg-surface shadow-[0_1px_0_rgba(22,35,59,0.04)]; }
+  .card-header { @apply flex items-center justify-between gap-3 border-b border-line px-4 py-3; }
+  .card-title { @apply text-[13px] font-semibold tracking-wide text-ink uppercase; }
+  .btn { @apply inline-flex items-center justify-center gap-1.5 rounded-md border px-3 py-1.5 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply inline-flex items-center justify-center gap-1.5 rounded-md border px-3 py-1.5 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50 border-navy bg-navy text-white hover:bg-navy-2; }
+  .btn-secondary { @apply inline-flex items-center justify-center gap-1.5 rounded-md border px-3 py-1.5 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50 border-line-strong bg-surface text-ink hover:bg-surface-2; }
+  .btn-ghost { @apply inline-flex items-center justify-center gap-1.5 rounded-md border px-3 py-1.5 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50 border-transparent text-ink-2 hover:bg-surface-2 hover:text-ink; }
+  .btn-danger { @apply inline-flex items-center justify-center gap-1.5 rounded-md border px-3 py-1.5 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50 border-blocked bg-surface text-blocked hover:bg-blocked-bg; }
+  .input { @apply w-full rounded-md border border-line-strong bg-surface px-2.5 py-1.5 text-sm text-ink placeholder:text-ink-3 focus:border-accent focus:outline-none; }
+  .label { @apply mb-1 block text-xs font-medium text-ink-2; }
+  .th { @apply border-b border-line bg-surface-2 px-3 py-2 text-left text-[11px] font-semibold tracking-wide whitespace-nowrap text-ink-3 uppercase; }
+  .td { @apply border-b border-line px-3 py-2 align-top text-sm text-ink; }
+  .mono { @apply font-mono text-[12px]; }
+  .link { @apply font-medium text-accent hover:underline; }
+}
+
+/* Rendered Markdown documentation */
+.doc h1 { font-size: 1.6rem; font-weight: 650; margin: 0 0 .75rem; letter-spacing: -.01em; }
+.doc h2 { font-size: 1.2rem; font-weight: 650; margin: 1.6rem 0 .5rem; padding-top: .6rem; border-top: 1px solid var(--color-line); }
+.doc h3 { font-size: 1rem; font-weight: 650; margin: 1.2rem 0 .4rem; }
+.doc p, .doc ul, .doc ol { margin: .5rem 0; color: var(--color-ink-2); }
+.doc ul { list-style: disc; padding-left: 1.3rem; } .doc ol { list-style: decimal; padding-left: 1.3rem; }
+.doc code { font-family: var(--font-mono); font-size: .85em; background: var(--color-surface-2); border: 1px solid var(--color-line); border-radius: 4px; padding: 0 .3em; }
+.doc pre { background: var(--color-navy); color: #e8ecf3; border-radius: 6px; padding: .8rem 1rem; overflow-x: auto; margin: .75rem 0; }
+.doc pre code { background: none; border: 0; color: inherit; padding: 0; }
+.doc table { border-collapse: collapse; margin: .75rem 0; font-size: .9em; display: block; overflow-x: auto; }
+.doc th, .doc td { border: 1px solid var(--color-line); padding: .35rem .6rem; text-align: left; vertical-align: top; }
+.doc th { background: var(--color-surface-2); }
+.doc a { color: var(--color-accent); text-decoration: underline; }
+.doc blockquote { border-left: 3px solid var(--color-line-strong); padding-left: .8rem; color: var(--color-ink-2); }

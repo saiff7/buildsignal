@@ -1,0 +1,26 @@
+# Optional containerised deployment. The default local path is `make install init seed dev`.
+# Ollama is NOT included: run it on the host if you want the optional AI features. Note that the backend only
+# accepts loopback Ollama hosts, so AI features are disabled in this compose setup by default.
+services:
+  backend:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    environment:
+      BUILDSIGNAL_DATABASE_URL: ${BUILDSIGNAL_DATABASE_URL:-sqlite:///./data/buildsignal.db}
+      BUILDSIGNAL_CORS_ORIGINS: http://localhost:8080
+      BUILDSIGNAL_AI_ENABLED: "false"
+    volumes: [buildsignal-data:/app/backend/data]
+    ports: ["127.0.0.1:8000:8000"]
+  frontend:
+    build: { context: frontend }
+    depends_on: [backend]
+    ports: ["127.0.0.1:8080:8080"]
+  # Optional PostgreSQL: `docker compose --profile postgres up` and set
+  # BUILDSIGNAL_DATABASE_URL=postgresql+psycopg://buildsignal:buildsignal@postgres:5432/buildsignal
+  postgres:
+    image: postgres:16-alpine
+    profiles: [postgres]
+    environment: { POSTGRES_USER: buildsignal, POSTGRES_PASSWORD: buildsignal, POSTGRES_DB: buildsignal }
+    volumes: [buildsignal-pg:/var/lib/postgresql/data]
+volumes:
+  buildsignal-data:
+  buildsignal-pg:

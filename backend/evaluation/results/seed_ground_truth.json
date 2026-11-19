@@ -1,0 +1,891 @@
+{
+  "evaluation_run_id": 2,
+  "name": "seed_ground_truth",
+  "dataset_version": "1.0.0",
+  "rule_set": "e948473a7db24b33",
+  "metrics": {
+    "cases": 1,
+    "classification_accuracy": 1.0,
+    "classifications_evaluated": 30,
+    "critical_cases": 1,
+    "critical_passed": 1,
+    "errors": 0,
+    "evidence_coverage": 1.0,
+    "failed": 0,
+    "false_clear_count": 0,
+    "false_negative_count": 0,
+    "false_positive_count": 0,
+    "finding_level": {
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 45
+    },
+    "findings_generated": 48,
+    "missing_provenance_findings": 0,
+    "passed": 1,
+    "per_rule": {
+      "AMBIGUOUS_REFERENCE": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "DELIVERY_LATE": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 3
+      },
+      "DELIVERY_PARTIAL": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "DELIVERY_QUANTITY_SHORT": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "DELIVERY_STATUS_UNKNOWN": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "DUPLICATE_EXTERNAL_ID": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "INCONSISTENT_SOURCE_TIMESTAMPS": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "INSPECTION_FAILED": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "INSPECTION_NOT_SCHEDULED": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "MATERIAL_NO_DELIVERY": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "ORPHANED_RECORD": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "OWNER_MISSING": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 3
+      },
+      "OWNER_UNRESOLVED": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "PREDECESSOR_BLOCKED": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "PREDECESSOR_FINISH_AFTER_SUCCESSOR_START": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "REFERENCE_UNRESOLVED": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 3
+      },
+      "REQUIREMENT_PROFILE_MISSING": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "REVISION_CONFLICT": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "RFI_BLOCKING_OPEN": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 3
+      },
+      "RFI_NO_LINKED_ACTIVITY": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "RFI_NO_RESPONSIBLE_PARTY": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "RFI_OVERDUE": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "RFI_STATUS_CONFLICT": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "SCHEDULE_FINISH_BEFORE_START": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "STALE_RECORD": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "SUBMITTAL_APPROVED_AS_NOTED": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "SUBMITTAL_AWAITING_REVIEW": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 3
+      },
+      "SUBMITTAL_NO_REVIEWER": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "SUBMITTAL_REJECTED": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "SUBMITTAL_REQUIRED_MISSING": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "TRADE_PARTNER_INACTIVE": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "TRADE_PARTNER_MISSING": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      }
+    },
+    "referential_integrity_detection_recall": 1.0,
+    "reproducible_cases": 1,
+    "source_backed_evidence_coverage": 1.0,
+    "targets": {
+      "critical_handling": "100%",
+      "evidence_coverage": "100%",
+      "false_clear": 0
+    }
+  },
+  "results": [
+    {
+      "actual_tuples": [
+        [
+          "ACT-104",
+          "DELIVERY_LATE"
+        ],
+        [
+          "ACT-104",
+          "RFI_BLOCKING_OPEN"
+        ],
+        [
+          "ACT-104",
+          "SUBMITTAL_AWAITING_REVIEW"
+        ],
+        [
+          "ACT-106",
+          "PREDECESSOR_BLOCKED"
+        ],
+        [
+          "ACT-110",
+          "DELIVERY_QUANTITY_SHORT"
+        ],
+        [
+          "ACT-110",
+          "INSPECTION_NOT_SCHEDULED"
+        ],
+        [
+          "ACT-110",
+          "PREDECESSOR_FINISH_AFTER_SUCCESSOR_START"
+        ],
+        [
+          "ACT-111",
+          "DELIVERY_LATE"
+        ],
+        [
+          "ACT-111",
+          "RFI_BLOCKING_OPEN"
+        ],
+        [
+          "ACT-111",
+          "SUBMITTAL_APPROVED_AS_NOTED"
+        ],
+        [
+          "ACT-112",
+          "SUBMITTAL_REJECTED"
+        ],
+        [
+          "ACT-113",
+          "AMBIGUOUS_REFERENCE"
+        ],
+        [
+          "ACT-113",
+          "DUPLICATE_EXTERNAL_ID"
+        ],
+        [
+          "ACT-113",
+          "MATERIAL_NO_DELIVERY"
+        ],
+        [
+          "ACT-113",
+          "RFI_BLOCKING_OPEN"
+        ],
+        [
+          "ACT-113",
+          "SUBMITTAL_AWAITING_REVIEW"
+        ],
+        [
+          "ACT-113",
+          "SUBMITTAL_NO_REVIEWER"
+        ],
+        [
+          "ACT-114",
+          "DELIVERY_PARTIAL"
+        ],
+        [
+          "ACT-114",
+          "SUBMITTAL_AWAITING_REVIEW"
+        ],
+        [
+          "ACT-116",
+          "OWNER_MISSING"
+        ],
+        [
+          "ACT-117",
+          "SCHEDULE_FINISH_BEFORE_START"
+        ],
+        [
+          "ACT-118",
+          "INSPECTION_FAILED"
+        ],
+        [
+          "ACT-119",
+          "DELIVERY_LATE"
+        ],
+        [
+          "ACT-120",
+          "DELIVERY_STATUS_UNKNOWN"
+        ],
+        [
+          "ACT-121",
+          "INCONSISTENT_SOURCE_TIMESTAMPS"
+        ],
+        [
+          "ACT-122",
+          "RFI_OVERDUE"
+        ],
+        [
+          "ACT-123",
+          "RFI_OVERDUE"
+        ],
+        [
+          "ACT-123",
+          "STALE_RECORD"
+        ],
+        [
+          "ACT-124",
+          "OWNER_MISSING"
+        ],
+        [
+          "ACT-124",
+          "RFI_NO_RESPONSIBLE_PARTY"
+        ],
+        [
+          "ACT-125",
+          "RFI_STATUS_CONFLICT"
+        ],
+        [
+          "ACT-126",
+          "INCONSISTENT_SOURCE_TIMESTAMPS"
+        ],
+        [
+          "ACT-126",
+          "INSPECTION_NOT_SCHEDULED"
+        ],
+        [
+          "ACT-126",
+          "REVISION_CONFLICT"
+        ],
+        [
+          "ACT-126",
+          "TRADE_PARTNER_INACTIVE"
+        ],
+        [
+          "ACT-127",
+          "OWNER_MISSING"
+        ],
+        [
+          "ACT-127",
+          "REFERENCE_UNRESOLVED"
+        ],
+        [
+          "ACT-127",
+          "SUBMITTAL_REQUIRED_MISSING"
+        ],
+        [
+          "ACT-128",
+          "OWNER_UNRESOLVED"
+        ],
+        [
+          "ACT-128",
+          "REFERENCE_UNRESOLVED"
+        ],
+        [
+          "ACT-128",
+          "REQUIREMENT_PROFILE_MISSING"
+        ],
+        [
+          "ACT-128",
+          "TRADE_PARTNER_MISSING"
+        ],
+        [
+          "PROJECT",
+          "ORPHANED_RECORD"
+        ],
+        [
+          "PROJECT",
+          "REFERENCE_UNRESOLVED"
+        ],
+        [
+          "PROJECT",
+          "RFI_NO_LINKED_ACTIVITY"
+        ]
+      ],
+      "category": "seed",
+      "classification_results": [
+        {
+          "activity": "ACT-101",
+          "actual": null,
+          "correct": true,
+          "expected": null,
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-102",
+          "actual": null,
+          "correct": true,
+          "expected": null,
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-103",
+          "actual": null,
+          "correct": true,
+          "expected": null,
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-104",
+          "actual": "BLOCKED",
+          "correct": true,
+          "expected": "BLOCKED",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-105",
+          "actual": null,
+          "correct": true,
+          "expected": null,
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-106",
+          "actual": "AT_RISK",
+          "correct": true,
+          "expected": "AT_RISK",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-107",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-108",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-109",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-110",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-111",
+          "actual": "BLOCKED",
+          "correct": true,
+          "expected": "BLOCKED",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-112",
+          "actual": "BLOCKED",
+          "correct": true,
+          "expected": "BLOCKED",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-113",
+          "actual": "BLOCKED",
+          "correct": true,
+          "expected": "BLOCKED",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-114",
+          "actual": "AT_RISK",
+          "correct": true,
+          "expected": "AT_RISK",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-115",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-116",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-117",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-118",
+          "actual": "BLOCKED",
+          "correct": true,
+          "expected": "BLOCKED",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-119",
+          "actual": "AT_RISK",
+          "correct": true,
+          "expected": "AT_RISK",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-120",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-121",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-122",
+          "actual": "AT_RISK",
+          "correct": true,
+          "expected": "AT_RISK",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-123",
+          "actual": "AT_RISK",
+          "correct": true,
+          "expected": "AT_RISK",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-124",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-125",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-126",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-127",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-128",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-129",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-130",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 48,
+        "missing_provenance_findings": 0,
+        "with_evidence": 48,
+        "with_source_evidence": 48
+      },
+      "expected_tuples": [
+        [
+          "ACT-104",
+          "DELIVERY_LATE"
+        ],
+        [
+          "ACT-104",
+          "RFI_BLOCKING_OPEN"
+        ],
+        [
+          "ACT-104",
+          "SUBMITTAL_AWAITING_REVIEW"
+        ],
+        [
+          "ACT-106",
+          "PREDECESSOR_BLOCKED"
+        ],
+        [
+          "ACT-110",
+          "DELIVERY_QUANTITY_SHORT"
+        ],
+        [
+          "ACT-110",
+          "INSPECTION_NOT_SCHEDULED"
+        ],
+        [
+          "ACT-110",
+          "PREDECESSOR_FINISH_AFTER_SUCCESSOR_START"
+        ],
+        [
+          "ACT-111",
+          "DELIVERY_LATE"
+        ],
+        [
+          "ACT-111",
+          "RFI_BLOCKING_OPEN"
+        ],
+        [
+          "ACT-111",
+          "SUBMITTAL_APPROVED_AS_NOTED"
+        ],
+        [
+          "ACT-112",
+          "SUBMITTAL_REJECTED"
+        ],
+        [
+          "ACT-113",
+          "AMBIGUOUS_REFERENCE"
+        ],
+        [
+          "ACT-113",
+          "DUPLICATE_EXTERNAL_ID"
+        ],
+        [
+          "ACT-113",
+          "MATERIAL_NO_DELIVERY"
+        ],
+        [
+          "ACT-113",
+          "RFI_BLOCKING_OPEN"
+        ],
+        [
+          "ACT-113",
+          "SUBMITTAL_AWAITING_REVIEW"
+        ],
+        [
+          "ACT-113",
+          "SUBMITTAL_NO_REVIEWER"
+        ],
+        [
+          "ACT-114",
+          "DELIVERY_PARTIAL"
+        ],
+        [
+          "ACT-114",
+          "SUBMITTAL_AWAITING_REVIEW"
+        ],
+        [
+          "ACT-116",
+          "OWNER_MISSING"
+        ],
+        [
+          "ACT-117",
+          "SCHEDULE_FINISH_BEFORE_START"
+        ],
+        [
+          "ACT-118",
+          "INSPECTION_FAILED"
+        ],
+        [
+          "ACT-119",
+          "DELIVERY_LATE"
+        ],
+        [
+          "ACT-120",
+          "DELIVERY_STATUS_UNKNOWN"
+        ],
+        [
+          "ACT-121",
+          "INCONSISTENT_SOURCE_TIMESTAMPS"
+        ],
+        [
+          "ACT-122",
+          "RFI_OVERDUE"
+        ],
+        [
+          "ACT-123",
+          "RFI_OVERDUE"
+        ],
+        [
+          "ACT-123",
+          "STALE_RECORD"
+        ],
+        [
+          "ACT-124",
+          "OWNER_MISSING"
+        ],
+        [
+          "ACT-124",
+          "RFI_NO_RESPONSIBLE_PARTY"
+        ],
+        [
+          "ACT-125",
+          "RFI_STATUS_CONFLICT"
+        ],
+        [
+          "ACT-126",
+          "INCONSISTENT_SOURCE_TIMESTAMPS"
+        ],
+        [
+          "ACT-126",
+          "INSPECTION_NOT_SCHEDULED"
+        ],
+        [
+          "ACT-126",
+          "REVISION_CONFLICT"
+        ],
+        [
+          "ACT-126",
+          "TRADE_PARTNER_INACTIVE"
+        ],
+        [
+          "ACT-127",
+          "OWNER_MISSING"
+        ],
+        [
+          "ACT-127",
+          "REFERENCE_UNRESOLVED"
+        ],
+        [
+          "ACT-127",
+          "SUBMITTAL_REQUIRED_MISSING"
+        ],
+        [
+          "ACT-128",
+          "OWNER_UNRESOLVED"
+        ],
+        [
+          "ACT-128",
+          "REFERENCE_UNRESOLVED"
+        ],
+        [
+          "ACT-128",
+          "REQUIREMENT_PROFILE_MISSING"
+        ],
+        [
+          "ACT-128",
+          "TRADE_PARTNER_MISSING"
+        ],
+        [
+          "PROJECT",
+          "ORPHANED_RECORD"
+        ],
+        [
+          "PROJECT",
+          "REFERENCE_UNRESOLVED"
+        ],
+        [
+          "PROJECT",
+          "RFI_NO_LINKED_ACTIVITY"
+        ]
+      ],
+      "id": "SEED-HPT-001",
+      "missing": [],
+      "name": "Harbor Point seed dataset vs ground_truth.json",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    }
+  ]
+}

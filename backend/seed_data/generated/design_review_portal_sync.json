@@ -1,0 +1,18 @@
+{
+  "records": [
+    {
+      "Submittal Number": "SUB-024",
+      "Title": "Spray-applied fireproofing product data",
+      "Spec Section": "07 81 00",
+      "Revision": 1,
+      "Status": "Revise and Resubmit",
+      "Submitted Date": "2026-10-27",
+      "Required Date": "2026-11-10",
+      "Review Date": "2026-11-08",
+      "Reviewer": "Architect of Record (fictional)",
+      "Related Activities": "ACT-126",
+      "External Reference": "SL-2024",
+      "Last Modified": "2026-11-09T14:30:00Z"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "records": [
+    {
+      "Company Code": "TP-01",
+      "Company Name": "Granite Ridge Concrete (fictional)",
+      "Trade": "CONCRETE",
+      "Status": "Active",
+      "Revision": 0,
+      "Last Modified": "2026-10-17T14:30:00Z"
+    },
+    {
+      "Company Code": "TP-02",
+      "Company Name": "Bayside Steel Erectors (fictional)",
+      "Trade": "STRUCTURAL_STEEL",
+      "Status": "Active",
+      "Revision": 0,
+      "Last Modified": "2026-10-17T14:30:00Z"
+    },
+    {
+      "Company Code": "TP-03",
+      "Company Name": "Northshore Mechanical (fictional)",
+      "Trade": "MECHANICAL",
+      "Status": "Active",
+      "Revision": 0,
+      "Last Modified": "2026-10-17T14:30:00Z"
+    },
+    {
+      "Company Code": "TP-04",
+      "Company Name": "Tidewater Electric (fictional)",
+      "Trade": "ELECTRICAL",
+      "Status": "Active",
+      "Revision": 0,
+      "Last Modified": "2026-10-17T14:30:00Z"
+    },
+    {
+      "Company Code": "TP-05",
+      "Company Name": "Commonwealth Plumbing & Fire Protection (fictional)",
+      "Trade": "PLUMBING",
+      "Status": "Active",
+      "Revision": 0,
+      "Last Modified": "2026-10-17T14:30:00Z"
+    },
+    {
+      "Company Code": "TP-06",
+      "Company Name": "Beacon Drywall & Ceilings (fictional)",
+      "Trade": "DRYWALL",
+      "Status": "Active",
+      "Revision": 0,
+      "Last Modified": "2026-10-17T14:30:00Z"
+    },
+    {
+      "Company Code": "TP-07",
+      "Company Name": "Clearview Curtain Wall (fictional)",
+      "Trade": "CURTAIN_WALL",
+      "Status": "Active",
+      "Revision": 0,
+      "Last Modified": "2026-10-17T14:30:00Z"
+    },
+    {
+      "Company Code": "TP-08",
+      "Company Name": "Old Colony Fireproofing (fictional)",
+      "Trade": "FIREPROOFING",
+      "Status": "Inactive",
+      "Revision": 0,
+      "Last Modified": "2026-10-17T14:30:00Z"
+    }
+  ]
+}

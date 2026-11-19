@@ -1,0 +1,3185 @@
+{
+  "evaluation_run_id": 1,
+  "name": "rule_engine_scenarios",
+  "dataset_version": "golden-scenarios-1.0.0",
+  "rule_set": "e948473a7db24b33",
+  "metrics": {
+    "cases": 71,
+    "classification_accuracy": 1.0,
+    "classifications_evaluated": 78,
+    "critical_cases": 25,
+    "critical_passed": 25,
+    "errors": 0,
+    "evidence_coverage": 1.0,
+    "failed": 0,
+    "false_clear_count": 0,
+    "false_negative_count": 0,
+    "false_positive_count": 0,
+    "finding_level": {
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 73
+    },
+    "findings_generated": 73,
+    "missing_provenance_findings": 1,
+    "passed": 71,
+    "per_rule": {
+      "AMBIGUOUS_REFERENCE": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "DELIVERY_DATE_CONFLICT": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "DELIVERY_LATE": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "DELIVERY_PARTIAL": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "DELIVERY_QUANTITY_SHORT": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "DELIVERY_STATUS_UNKNOWN": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "DEPENDENCY_LOOP": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "DEPENDENCY_MISSING_ACTIVITY": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "DUPLICATE_EXTERNAL_ID": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "DUPLICATE_REVISION": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "INCONSISTENT_SOURCE_TIMESTAMPS": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "INSPECTION_FAILED": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "INSPECTION_INCOMPLETE": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "INSPECTION_NOT_SCHEDULED": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "INSPECTION_REQUIRED_MISSING": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "INSPECTION_RESULT_UNKNOWN": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "INVALID_DATE_ORDER": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "MATERIAL_NO_DELIVERY": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "MATERIAL_REQUIRED_MISSING": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "MISSING_PROVENANCE": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "ORPHANED_RECORD": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 3
+      },
+      "OWNER_MISSING": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "OWNER_UNRESOLVED": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "PREDECESSOR_BLOCKED": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "PREDECESSOR_FINISH_AFTER_SUCCESSOR_START": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "PREDECESSOR_INCOMPLETE": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "REFERENCE_UNRESOLVED": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 4
+      },
+      "REQUIREMENT_PROFILE_MISSING": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "REVISION_CONFLICT": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "RFI_BLOCKING_OPEN": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 4
+      },
+      "RFI_NO_LINKED_ACTIVITY": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "RFI_NO_RESPONSIBLE_PARTY": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "RFI_OVERDUE": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "RFI_STATUS_CONFLICT": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "SCHEDULE_FINISH_BEFORE_START": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "SCHEDULE_MISSING_START": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "SCHEDULE_MISSING_TRADE_OR_AREA": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "SCHEDULE_PAST_NOT_STARTED": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "STALE_RECORD": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "SUBMITTAL_APPROVED_AS_NOTED": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "SUBMITTAL_AWAITING_REVIEW": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 3
+      },
+      "SUBMITTAL_LATE_FOR_NEED_DATE": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "SUBMITTAL_NO_REVIEWER": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "SUBMITTAL_REJECTED": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "SUBMITTAL_REQUIRED_MISSING": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 2
+      },
+      "SUBMITTAL_REVISE_RESUBMIT": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "SUBMITTAL_REVISION_MISMATCH": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "SUBMITTAL_STATUS_UNKNOWN": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "SUCCESSOR_STARTED_BEFORE_PREDECESSOR": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "TRADE_PARTNER_INACTIVE": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      },
+      "TRADE_PARTNER_MISSING": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tp": 1
+      }
+    },
+    "referential_integrity_detection_recall": 1.0,
+    "reproducible_cases": 71,
+    "source_backed_evidence_coverage": 0.9863013698630136,
+    "targets": {
+      "critical_handling": "100%",
+      "evidence_coverage": "100%",
+      "false_clear": 0
+    }
+  },
+  "results": [
+    {
+      "actual_tuples": [],
+      "category": "normal",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 0,
+        "missing_provenance_findings": 0,
+        "with_evidence": 0,
+        "with_source_evidence": 0
+      },
+      "expected_tuples": [],
+      "id": "S01",
+      "missing": [],
+      "name": "Complete activity with every configured record satisfied",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "RFI_BLOCKING_OPEN"
+        ]
+      ],
+      "category": "rfi",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "BLOCKED",
+          "correct": true,
+          "expected": "BLOCKED",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "RFI_BLOCKING_OPEN"
+        ]
+      ],
+      "id": "S02",
+      "missing": [],
+      "name": "Open RFI explicitly blocking work",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [],
+      "category": "false_positive",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 0,
+        "missing_provenance_findings": 0,
+        "with_evidence": 0,
+        "with_source_evidence": 0
+      },
+      "expected_tuples": [],
+      "id": "S03",
+      "missing": [],
+      "name": "Open non-blocking RFI that is not overdue (false-positive guard)",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "RFI_OVERDUE"
+        ]
+      ],
+      "category": "rfi",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "AT_RISK",
+          "correct": true,
+          "expected": "AT_RISK",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "RFI_OVERDUE"
+        ]
+      ],
+      "id": "S04",
+      "missing": [],
+      "name": "Overdue non-blocking RFI",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "RFI_BLOCKING_OPEN"
+        ],
+        [
+          "ACT-1",
+          "RFI_OVERDUE"
+        ]
+      ],
+      "category": "multiple",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "BLOCKED",
+          "correct": true,
+          "expected": "BLOCKED",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 2,
+        "missing_provenance_findings": 0,
+        "with_evidence": 2,
+        "with_source_evidence": 2
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "RFI_BLOCKING_OPEN"
+        ],
+        [
+          "ACT-1",
+          "RFI_OVERDUE"
+        ]
+      ],
+      "id": "S05",
+      "missing": [],
+      "name": "Overdue blocking RFI",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "RFI_NO_RESPONSIBLE_PARTY"
+        ]
+      ],
+      "category": "rfi",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "RFI_NO_RESPONSIBLE_PARTY"
+        ]
+      ],
+      "id": "S06",
+      "missing": [],
+      "name": "Open RFI without responsible party",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [],
+      "category": "false_positive",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 0,
+        "missing_provenance_findings": 0,
+        "with_evidence": 0,
+        "with_source_evidence": 0
+      },
+      "expected_tuples": [],
+      "id": "S07",
+      "missing": [],
+      "name": "Closed RFI with blank responsible party (false-positive guard)",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "PROJECT",
+          "REFERENCE_UNRESOLVED"
+        ],
+        [
+          "PROJECT",
+          "RFI_NO_LINKED_ACTIVITY"
+        ]
+      ],
+      "category": "orphan",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 2,
+        "missing_provenance_findings": 0,
+        "with_evidence": 2,
+        "with_source_evidence": 2
+      },
+      "expected_tuples": [
+        [
+          "PROJECT",
+          "REFERENCE_UNRESOLVED"
+        ],
+        [
+          "PROJECT",
+          "RFI_NO_LINKED_ACTIVITY"
+        ]
+      ],
+      "id": "S08",
+      "missing": [],
+      "name": "RFI references a nonexistent activity",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "RFI_STATUS_CONFLICT"
+        ]
+      ],
+      "category": "conflict",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "RFI_STATUS_CONFLICT"
+        ]
+      ],
+      "id": "S09",
+      "missing": [],
+      "name": "Same RFI revision reported Open and Closed by two systems",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [],
+      "category": "false_positive",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 0,
+        "missing_provenance_findings": 0,
+        "with_evidence": 0,
+        "with_source_evidence": 0
+      },
+      "expected_tuples": [],
+      "id": "S10",
+      "missing": [],
+      "name": "Answered blocking RFI counts as responded (configured open statuses)",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_AWAITING_REVIEW"
+        ]
+      ],
+      "category": "submittal",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "AT_RISK",
+          "correct": true,
+          "expected": "AT_RISK",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_AWAITING_REVIEW"
+        ]
+      ],
+      "id": "S11",
+      "missing": [],
+      "name": "Submittal under review",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_REJECTED"
+        ]
+      ],
+      "category": "submittal",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "BLOCKED",
+          "correct": true,
+          "expected": "BLOCKED",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_REJECTED"
+        ]
+      ],
+      "id": "S12",
+      "missing": [],
+      "name": "Rejected submittal",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_REVISE_RESUBMIT"
+        ]
+      ],
+      "category": "submittal",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "BLOCKED",
+          "correct": true,
+          "expected": "BLOCKED",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_REVISE_RESUBMIT"
+        ]
+      ],
+      "id": "S13",
+      "missing": [],
+      "name": "Submittal returned revise and resubmit",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_REQUIRED_MISSING"
+        ]
+      ],
+      "category": "missing",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_REQUIRED_MISSING"
+        ]
+      ],
+      "id": "S14",
+      "missing": [],
+      "name": "Required submittal missing",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_APPROVED_AS_NOTED"
+        ]
+      ],
+      "category": "submittal",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_APPROVED_AS_NOTED"
+        ]
+      ],
+      "id": "S15",
+      "missing": [],
+      "name": "Approved-as-noted is not treated as approval by default",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_AWAITING_REVIEW"
+        ],
+        [
+          "ACT-1",
+          "SUBMITTAL_NO_REVIEWER"
+        ]
+      ],
+      "category": "submittal",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 2,
+        "missing_provenance_findings": 0,
+        "with_evidence": 2,
+        "with_source_evidence": 2
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_AWAITING_REVIEW"
+        ],
+        [
+          "ACT-1",
+          "SUBMITTAL_NO_REVIEWER"
+        ]
+      ],
+      "id": "S16",
+      "missing": [],
+      "name": "Submitted with no reviewer",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_AWAITING_REVIEW"
+        ],
+        [
+          "ACT-1",
+          "SUBMITTAL_LATE_FOR_NEED_DATE"
+        ]
+      ],
+      "category": "submittal",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "AT_RISK",
+          "correct": true,
+          "expected": "AT_RISK",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 2,
+        "missing_provenance_findings": 0,
+        "with_evidence": 2,
+        "with_source_evidence": 2
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_AWAITING_REVIEW"
+        ],
+        [
+          "ACT-1",
+          "SUBMITTAL_LATE_FOR_NEED_DATE"
+        ]
+      ],
+      "id": "S17",
+      "missing": [],
+      "name": "Pending submittal required after activity start",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_STATUS_UNKNOWN"
+        ]
+      ],
+      "category": "unknown",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_STATUS_UNKNOWN"
+        ]
+      ],
+      "id": "S18",
+      "missing": [],
+      "name": "Unrecognised submittal status",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_REVISION_MISMATCH"
+        ]
+      ],
+      "category": "revision",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "SUBMITTAL_REVISION_MISMATCH"
+        ]
+      ],
+      "id": "S19",
+      "missing": [],
+      "name": "Material released against superseded submittal revision",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "MATERIAL_REQUIRED_MISSING"
+        ]
+      ],
+      "category": "missing",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "MATERIAL_REQUIRED_MISSING"
+        ]
+      ],
+      "id": "S20",
+      "missing": [],
+      "name": "Required material record missing",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "MATERIAL_NO_DELIVERY"
+        ]
+      ],
+      "category": "material",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "MATERIAL_NO_DELIVERY"
+        ]
+      ],
+      "id": "S21",
+      "missing": [],
+      "name": "Material with no delivery record",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "DELIVERY_LATE"
+        ]
+      ],
+      "category": "material",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "AT_RISK",
+          "correct": true,
+          "expected": "AT_RISK",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "DELIVERY_LATE"
+        ]
+      ],
+      "id": "S22",
+      "missing": [],
+      "name": "Delivery expected after need date",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [],
+      "category": "false_positive",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 0,
+        "missing_provenance_findings": 0,
+        "with_evidence": 0,
+        "with_source_evidence": 0
+      },
+      "expected_tuples": [],
+      "id": "S23",
+      "missing": [],
+      "name": "Delivery expected exactly on need date (boundary)",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "DELIVERY_PARTIAL"
+        ]
+      ],
+      "category": "material",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "AT_RISK",
+          "correct": true,
+          "expected": "AT_RISK",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "DELIVERY_PARTIAL"
+        ]
+      ],
+      "id": "S24",
+      "missing": [],
+      "name": "Partial delivery",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "DELIVERY_QUANTITY_SHORT"
+        ]
+      ],
+      "category": "material",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "AT_RISK",
+          "correct": true,
+          "expected": "AT_RISK",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "DELIVERY_QUANTITY_SHORT"
+        ]
+      ],
+      "id": "S25",
+      "missing": [],
+      "name": "Delivered quantity short",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "DELIVERY_STATUS_UNKNOWN"
+        ]
+      ],
+      "category": "unknown",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "DELIVERY_STATUS_UNKNOWN"
+        ]
+      ],
+      "id": "S26",
+      "missing": [],
+      "name": "Unrecognised delivery status",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "DELIVERY_DATE_CONFLICT"
+        ]
+      ],
+      "category": "conflict",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "DELIVERY_DATE_CONFLICT"
+        ]
+      ],
+      "id": "S27",
+      "missing": [],
+      "name": "Two delivery records for one shipment disagree on date",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "PROJECT",
+          "ORPHANED_RECORD"
+        ],
+        [
+          "PROJECT",
+          "REFERENCE_UNRESOLVED"
+        ]
+      ],
+      "category": "orphan",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 2,
+        "missing_provenance_findings": 0,
+        "with_evidence": 2,
+        "with_source_evidence": 2
+      },
+      "expected_tuples": [
+        [
+          "PROJECT",
+          "ORPHANED_RECORD"
+        ],
+        [
+          "PROJECT",
+          "REFERENCE_UNRESOLVED"
+        ]
+      ],
+      "id": "S28",
+      "missing": [],
+      "name": "Delivery references unknown material",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "INSPECTION_REQUIRED_MISSING"
+        ]
+      ],
+      "category": "missing",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "INSPECTION_REQUIRED_MISSING"
+        ]
+      ],
+      "id": "S29",
+      "missing": [],
+      "name": "Required inspection missing",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "INSPECTION_NOT_SCHEDULED"
+        ]
+      ],
+      "category": "inspection",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "AT_RISK",
+          "correct": true,
+          "expected": "AT_RISK",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "INSPECTION_NOT_SCHEDULED"
+        ]
+      ],
+      "id": "S30",
+      "missing": [],
+      "name": "Inspection not scheduled",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "INSPECTION_FAILED"
+        ]
+      ],
+      "category": "inspection",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "BLOCKED",
+          "correct": true,
+          "expected": "BLOCKED",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "INSPECTION_FAILED"
+        ]
+      ],
+      "id": "S31",
+      "missing": [],
+      "name": "Failed inspection",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "INSPECTION_INCOMPLETE"
+        ]
+      ],
+      "category": "inspection",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "AT_RISK",
+          "correct": true,
+          "expected": "AT_RISK",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "INSPECTION_INCOMPLETE"
+        ]
+      ],
+      "id": "S32",
+      "missing": [],
+      "name": "Inspection scheduled in the past, not completed",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "INSPECTION_RESULT_UNKNOWN"
+        ]
+      ],
+      "category": "unknown",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "INSPECTION_RESULT_UNKNOWN"
+        ]
+      ],
+      "id": "S33",
+      "missing": [],
+      "name": "Completed inspection with no result",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [],
+      "category": "normal",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 0,
+        "missing_provenance_findings": 0,
+        "with_evidence": 0,
+        "with_source_evidence": 0
+      },
+      "expected_tuples": [],
+      "id": "S34",
+      "missing": [],
+      "name": "Passed inspection",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "OWNER_MISSING"
+        ]
+      ],
+      "category": "ownership",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "OWNER_MISSING"
+        ]
+      ],
+      "id": "S35",
+      "missing": [],
+      "name": "Activity has no owner",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "OWNER_UNRESOLVED"
+        ]
+      ],
+      "category": "ownership",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "OWNER_UNRESOLVED"
+        ]
+      ],
+      "id": "S36",
+      "missing": [],
+      "name": "Owner reference cannot be resolved",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "TRADE_PARTNER_MISSING"
+        ]
+      ],
+      "category": "ownership",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "TRADE_PARTNER_MISSING"
+        ]
+      ],
+      "id": "S37",
+      "missing": [],
+      "name": "Trade partner missing",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "TRADE_PARTNER_INACTIVE"
+        ]
+      ],
+      "category": "ownership",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "TRADE_PARTNER_INACTIVE"
+        ]
+      ],
+      "id": "S38",
+      "missing": [],
+      "name": "Trade partner inactive",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "PREDECESSOR_INCOMPLETE"
+        ]
+      ],
+      "category": "dependency",
+      "classification_results": [
+        {
+          "activity": "ACT-0",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-1",
+          "actual": "AT_RISK",
+          "correct": true,
+          "expected": "AT_RISK",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "PREDECESSOR_INCOMPLETE"
+        ]
+      ],
+      "id": "S39",
+      "missing": [],
+      "name": "Predecessor behind schedule and incomplete",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "PREDECESSOR_FINISH_AFTER_SUCCESSOR_START"
+        ]
+      ],
+      "category": "dependency",
+      "classification_results": [
+        {
+          "activity": "ACT-0",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "PREDECESSOR_FINISH_AFTER_SUCCESSOR_START"
+        ]
+      ],
+      "id": "S40",
+      "missing": [],
+      "name": "Predecessor finishes after successor starts",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "DEPENDENCY_MISSING_ACTIVITY"
+        ]
+      ],
+      "category": "orphan",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "DEPENDENCY_MISSING_ACTIVITY"
+        ]
+      ],
+      "id": "S41",
+      "missing": [],
+      "name": "Dependency references missing activity",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-0",
+          "DEPENDENCY_LOOP"
+        ],
+        [
+          "ACT-1",
+          "DEPENDENCY_LOOP"
+        ],
+        [
+          "ACT-1",
+          "PREDECESSOR_FINISH_AFTER_SUCCESSOR_START"
+        ]
+      ],
+      "category": "dependency",
+      "classification_results": [
+        {
+          "activity": "ACT-0",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 3,
+        "missing_provenance_findings": 0,
+        "with_evidence": 3,
+        "with_source_evidence": 3
+      },
+      "expected_tuples": [
+        [
+          "ACT-0",
+          "DEPENDENCY_LOOP"
+        ],
+        [
+          "ACT-1",
+          "DEPENDENCY_LOOP"
+        ],
+        [
+          "ACT-1",
+          "PREDECESSOR_FINISH_AFTER_SUCCESSOR_START"
+        ]
+      ],
+      "id": "S42",
+      "missing": [],
+      "name": "Dependency loop",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "PREDECESSOR_INCOMPLETE"
+        ],
+        [
+          "ACT-1",
+          "SUCCESSOR_STARTED_BEFORE_PREDECESSOR"
+        ]
+      ],
+      "category": "dependency",
+      "classification_results": [
+        {
+          "activity": "ACT-0",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 2,
+        "missing_provenance_findings": 0,
+        "with_evidence": 2,
+        "with_source_evidence": 2
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "PREDECESSOR_INCOMPLETE"
+        ],
+        [
+          "ACT-1",
+          "SUCCESSOR_STARTED_BEFORE_PREDECESSOR"
+        ]
+      ],
+      "id": "S43",
+      "missing": [],
+      "name": "Successor started while predecessor incomplete",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-0",
+          "RFI_BLOCKING_OPEN"
+        ],
+        [
+          "ACT-1",
+          "PREDECESSOR_BLOCKED"
+        ]
+      ],
+      "category": "dependency",
+      "classification_results": [
+        {
+          "activity": "ACT-0",
+          "actual": "BLOCKED",
+          "correct": true,
+          "expected": "BLOCKED",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-1",
+          "actual": "AT_RISK",
+          "correct": true,
+          "expected": "AT_RISK",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 2,
+        "missing_provenance_findings": 0,
+        "with_evidence": 2,
+        "with_source_evidence": 2
+      },
+      "expected_tuples": [
+        [
+          "ACT-0",
+          "RFI_BLOCKING_OPEN"
+        ],
+        [
+          "ACT-1",
+          "PREDECESSOR_BLOCKED"
+        ]
+      ],
+      "id": "S44",
+      "missing": [],
+      "name": "Predecessor classified BLOCKED",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [],
+      "category": "false_positive",
+      "classification_results": [
+        {
+          "activity": "ACT-0",
+          "actual": null,
+          "correct": true,
+          "expected": null,
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-1",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 0,
+        "missing_provenance_findings": 0,
+        "with_evidence": 0,
+        "with_source_evidence": 0
+      },
+      "expected_tuples": [],
+      "id": "S45",
+      "missing": [],
+      "name": "Completed predecessor (false-positive guard)",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "SCHEDULE_FINISH_BEFORE_START"
+        ]
+      ],
+      "category": "invalid_date",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "SCHEDULE_FINISH_BEFORE_START"
+        ]
+      ],
+      "id": "S46",
+      "missing": [],
+      "name": "Planned finish before planned start",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "SCHEDULE_MISSING_START"
+        ]
+      ],
+      "category": "unknown",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "SCHEDULE_MISSING_START"
+        ]
+      ],
+      "id": "S47",
+      "missing": [],
+      "name": "Activity without planned start",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "SCHEDULE_PAST_NOT_STARTED"
+        ]
+      ],
+      "category": "schedule",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "AT_RISK",
+          "correct": true,
+          "expected": "AT_RISK",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "SCHEDULE_PAST_NOT_STARTED"
+        ]
+      ],
+      "id": "S48",
+      "missing": [],
+      "name": "Planned start passed, still not started",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "SCHEDULE_MISSING_TRADE_OR_AREA"
+        ]
+      ],
+      "category": "schedule",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "SCHEDULE_MISSING_TRADE_OR_AREA"
+        ]
+      ],
+      "id": "S49",
+      "missing": [],
+      "name": "Activity with no work area",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "REFERENCE_UNRESOLVED"
+        ]
+      ],
+      "category": "orphan",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "REFERENCE_UNRESOLVED"
+        ]
+      ],
+      "id": "S50",
+      "missing": [],
+      "name": "Activity references unknown work area",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "REFERENCE_UNRESOLVED"
+        ]
+      ],
+      "category": "orphan",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "REFERENCE_UNRESOLVED"
+        ]
+      ],
+      "id": "S51",
+      "missing": [],
+      "name": "Schedule constraint references nonexistent RFI",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "DUPLICATE_EXTERNAL_ID"
+        ]
+      ],
+      "category": "duplicate",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "DUPLICATE_EXTERNAL_ID"
+        ]
+      ],
+      "id": "S52",
+      "missing": [],
+      "name": "Two materials share one external PO reference",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "AMBIGUOUS_REFERENCE"
+        ],
+        [
+          "ACT-1",
+          "DUPLICATE_EXTERNAL_ID"
+        ],
+        [
+          "PROJECT",
+          "ORPHANED_RECORD"
+        ]
+      ],
+      "category": "conflict",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 3,
+        "missing_provenance_findings": 0,
+        "with_evidence": 3,
+        "with_source_evidence": 3
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "AMBIGUOUS_REFERENCE"
+        ],
+        [
+          "ACT-1",
+          "DUPLICATE_EXTERNAL_ID"
+        ],
+        [
+          "PROJECT",
+          "ORPHANED_RECORD"
+        ]
+      ],
+      "id": "S53",
+      "missing": [],
+      "name": "Delivery reference matches two competing materials",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "REVISION_CONFLICT"
+        ]
+      ],
+      "category": "conflict",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "REVISION_CONFLICT"
+        ]
+      ],
+      "id": "S54",
+      "missing": [],
+      "name": "Conflicting submittal versions with the same revision",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "DUPLICATE_REVISION"
+        ]
+      ],
+      "category": "duplicate",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "DUPLICATE_REVISION"
+        ]
+      ],
+      "id": "S55",
+      "missing": [],
+      "name": "Identical submittal revision received twice",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [],
+      "category": "revision",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 0,
+        "missing_provenance_findings": 0,
+        "with_evidence": 0,
+        "with_source_evidence": 0
+      },
+      "expected_tuples": [],
+      "id": "S56",
+      "missing": [],
+      "name": "Newer approved revision supersedes pending revision",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [],
+      "category": "revision",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 0,
+        "missing_provenance_findings": 0,
+        "with_evidence": 0,
+        "with_source_evidence": 0
+      },
+      "expected_tuples": [],
+      "id": "S57",
+      "missing": [],
+      "name": "Older revision received after newer is not applied",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "INCONSISTENT_SOURCE_TIMESTAMPS"
+        ]
+      ],
+      "category": "timestamps",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "INCONSISTENT_SOURCE_TIMESTAMPS"
+        ]
+      ],
+      "id": "S58",
+      "missing": [],
+      "name": "Higher revision carries an older timestamp",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "INCONSISTENT_SOURCE_TIMESTAMPS"
+        ]
+      ],
+      "category": "timestamps",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "INCONSISTENT_SOURCE_TIMESTAMPS"
+        ]
+      ],
+      "id": "S59",
+      "missing": [],
+      "name": "Source timestamp after the reference date",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "STALE_RECORD"
+        ]
+      ],
+      "category": "stale",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "AT_RISK",
+          "correct": true,
+          "expected": "AT_RISK",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "STALE_RECORD"
+        ]
+      ],
+      "id": "S60",
+      "missing": [],
+      "name": "Open RFI not updated for 45 days",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [],
+      "category": "false_positive",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 0,
+        "missing_provenance_findings": 0,
+        "with_evidence": 0,
+        "with_source_evidence": 0
+      },
+      "expected_tuples": [],
+      "id": "S61",
+      "missing": [],
+      "name": "Closed RFI not updated for 45 days (false-positive guard)",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "INVALID_DATE_ORDER"
+        ]
+      ],
+      "category": "invalid_date",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "INVALID_DATE_ORDER"
+        ]
+      ],
+      "id": "S62",
+      "missing": [],
+      "name": "RFI due date before submitted date",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "REQUIREMENT_PROFILE_MISSING"
+        ]
+      ],
+      "category": "unknown",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "REQUIREMENT_PROFILE_MISSING"
+        ]
+      ],
+      "id": "S63",
+      "missing": [],
+      "name": "No requirement profile for trade",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "INSPECTION_REQUIRED_MISSING"
+        ],
+        [
+          "ACT-1",
+          "MATERIAL_REQUIRED_MISSING"
+        ],
+        [
+          "ACT-1",
+          "SUBMITTAL_REQUIRED_MISSING"
+        ]
+      ],
+      "category": "missing",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 3,
+        "missing_provenance_findings": 0,
+        "with_evidence": 3,
+        "with_source_evidence": 3
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "INSPECTION_REQUIRED_MISSING"
+        ],
+        [
+          "ACT-1",
+          "MATERIAL_REQUIRED_MISSING"
+        ],
+        [
+          "ACT-1",
+          "SUBMITTAL_REQUIRED_MISSING"
+        ]
+      ],
+      "id": "S64",
+      "missing": [],
+      "name": "All supporting records absent; profile requires them",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [],
+      "category": "normal",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 0,
+        "missing_provenance_findings": 0,
+        "with_evidence": 0,
+        "with_source_evidence": 0
+      },
+      "expected_tuples": [],
+      "id": "S65",
+      "missing": [],
+      "name": "Explicit profile requiring no records",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "DELIVERY_LATE"
+        ],
+        [
+          "ACT-1",
+          "OWNER_MISSING"
+        ],
+        [
+          "ACT-1",
+          "RFI_BLOCKING_OPEN"
+        ],
+        [
+          "ACT-1",
+          "SUBMITTAL_REJECTED"
+        ]
+      ],
+      "category": "multiple",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "BLOCKED",
+          "correct": true,
+          "expected": "BLOCKED",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 4,
+        "missing_provenance_findings": 0,
+        "with_evidence": 4,
+        "with_source_evidence": 4
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "DELIVERY_LATE"
+        ],
+        [
+          "ACT-1",
+          "OWNER_MISSING"
+        ],
+        [
+          "ACT-1",
+          "RFI_BLOCKING_OPEN"
+        ],
+        [
+          "ACT-1",
+          "SUBMITTAL_REJECTED"
+        ]
+      ],
+      "id": "S66",
+      "missing": [],
+      "name": "Multiple simultaneous issues",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "PROJECT",
+          "ORPHANED_RECORD"
+        ]
+      ],
+      "category": "orphan",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 0,
+        "with_evidence": 1,
+        "with_source_evidence": 1
+      },
+      "expected_tuples": [
+        [
+          "PROJECT",
+          "ORPHANED_RECORD"
+        ]
+      ],
+      "id": "S67",
+      "missing": [],
+      "name": "Submittal not related to any activity",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [
+        [
+          "ACT-1",
+          "MISSING_PROVENANCE"
+        ]
+      ],
+      "category": "provenance",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "NEEDS_REVIEW",
+          "correct": true,
+          "expected": "NEEDS_REVIEW",
+          "false_clear": false
+        }
+      ],
+      "critical": true,
+      "error": null,
+      "evidence": {
+        "findings": 1,
+        "missing_provenance_findings": 1,
+        "with_evidence": 1,
+        "with_source_evidence": 0
+      },
+      "expected_tuples": [
+        [
+          "ACT-1",
+          "MISSING_PROVENANCE"
+        ]
+      ],
+      "id": "S68",
+      "missing": [],
+      "name": "Activity record without source provenance",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [],
+      "category": "edge",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": null,
+          "correct": true,
+          "expected": null,
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 0,
+        "missing_provenance_findings": 0,
+        "with_evidence": 0,
+        "with_source_evidence": 0
+      },
+      "expected_tuples": [],
+      "id": "S69",
+      "missing": [],
+      "name": "Completed activity is not assessed",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [],
+      "category": "configuration",
+      "classification_results": [
+        {
+          "activity": "ACT-1",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 0,
+        "missing_provenance_findings": 0,
+        "with_evidence": 0,
+        "with_source_evidence": 0
+      },
+      "expected_tuples": [],
+      "id": "S70",
+      "missing": [],
+      "name": "Approved-as-noted with explicit configured interpretation APPROVED",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    },
+    {
+      "actual_tuples": [],
+      "category": "false_positive",
+      "classification_results": [
+        {
+          "activity": "ACT-0",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        },
+        {
+          "activity": "ACT-1",
+          "actual": "READY",
+          "correct": true,
+          "expected": "READY",
+          "false_clear": false
+        }
+      ],
+      "critical": false,
+      "error": null,
+      "evidence": {
+        "findings": 0,
+        "missing_provenance_findings": 0,
+        "with_evidence": 0,
+        "with_source_evidence": 0
+      },
+      "expected_tuples": [],
+      "id": "S71",
+      "missing": [],
+      "name": "Start-to-start tie is not evaluated as finish-to-start",
+      "passed": true,
+      "reproducible": true,
+      "unexpected": []
+    }
+  ]
+}

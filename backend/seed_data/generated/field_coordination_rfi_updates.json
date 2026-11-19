@@ -1,0 +1,34 @@
+{
+  "records": [
+    {
+      "RFI Number": "RFI-047",
+      "Subject": "Level 3 sprinkler branch routing around ductwork",
+      "Status": "Closed",
+      "Priority": "Normal",
+      "Submitted Date": "11/10/2026",
+      "Due Date": "11/22/2026",
+      "Response Date": "",
+      "Responsible Party": "Fire Protection Engineer (fictional)",
+      "Blocks Work": "No",
+      "Related Activities": "ACT-125",
+      "External Reference": "RL-10047",
+      "Revision": 0,
+      "Last Modified": "2026-11-12T14:30:00Z"
+    },
+    {
+      "RFI Number": "RFI-040",
+      "Subject": "Level 3 lighting layout revision",
+      "Status": "Closed",
+      "Priority": "Normal",
+      "Submitted Date": "11/04/2026",
+      "Due Date": "11/20/2026",
+      "Response Date": "11/09/2026",
+      "Responsible Party": "Architect of Record (fictional)",
+      "Blocks Work": "No",
+      "Related Activities": "ACT-121",
+      "External Reference": "RL-10040",
+      "Revision": 2,
+      "Last Modified": "2026-11-02T14:30:00Z"
+    }
+  ]
+}

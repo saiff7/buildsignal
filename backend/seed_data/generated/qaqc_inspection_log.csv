@@ -1,0 +1,11 @@
+Inspection ID,Type,Area Code,Required Date,Scheduled Date,Completed Date,Status,Result,Inspector,Related Activities,Revision,Last Modified
+INS-001,"Framing layout verification, Level 5",WA-L5,2026-11-17,2026-11-15,2026-11-15,Completed,Pass,QA/QC Inspector (fictional),ACT-115,0,2026-11-15T09:30:00Z
+INS-002,"Sprinkler hydrostatic test, Level 5",WA-L5,2026-12-01,2026-12-01,,Scheduled,,Fire Marshal Liaison (fictional),A1160,0,2026-11-13T09:30:00Z
+INS-003,"Slab-on-grade rebar inspection, Level 1",WA-L1,2026-11-23,2026-11-23,,Scheduled,,Special Inspector (fictional),A1170,0,2026-11-14T09:30:00Z
+INS-004,"Above-ceiling MEP inspection, Level 2 east",WA-L2,2026-11-14,2026-11-14,2026-11-14,Completed,Failed,Building Inspector (fictional),ACT-118,0,2026-11-14T09:30:00Z
+INS-005,"Domestic water pressure test, Level 2",WA-L2,2026-11-25,2026-11-25,,Scheduled,,QA/QC Inspector (fictional),ACT-108,0,2026-11-13T09:30:00Z
+INS-006,"In-wall cover inspection, Level 3 east",WA-L3,2026-11-21,,,Not Scheduled,,,ACT-110,0,2026-11-14T09:30:00Z
+INS-007,"Pressure test, Level 3 plumbing and sprinkler",WA-L3,2026-11-23,2026-11-23,,Scheduled,,QA/QC Inspector (fictional),ACT-109;ACT-125,0,2026-11-13T09:30:00Z
+INS-008,"Fireproofing thickness and density inspection, Level 5",WA-L5,2026-11-27,,,Not Scheduled,,,ACT-126,0,2026-11-28T09:30:00Z
+INS-009,"Demising wall framing inspection, Level 1",WA-L1,2026-11-28,2026-11-28,,Scheduled,,QA/QC Inspector (fictional),ACT-120,0,2026-11-14T09:30:00Z
+INS-010,"Firestopping inspection, Level 4 mechanical room",WA-L4M,2026-12-02,2026-12-02,,Scheduled,,Special Inspector (fictional),ACT-127,0,2026-11-14T09:30:00Z

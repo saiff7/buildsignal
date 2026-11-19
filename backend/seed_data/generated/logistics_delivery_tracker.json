@@ -1,0 +1,169 @@
+{
+  "records": [
+    {
+      "Delivery ID": "DEL-001",
+      "Material Ref": "MAT-001",
+      "Expected Date": "2026-11-10",
+      "Actual Date": "2026-11-10",
+      "Status": "Delivered",
+      "Qty Received": 640,
+      "Delivery Reference": "ASN-88101",
+      "Revision": 0,
+      "Last Modified": "2026-11-10T14:30:00Z"
+    },
+    {
+      "Delivery ID": "DEL-002",
+      "Material Ref": "MAT-002",
+      "Expected Date": "2026-11-27",
+      "Actual Date": "",
+      "Status": "In Transit",
+      "Qty Received": 0,
+      "Delivery Reference": "ASN-88102",
+      "Revision": 0,
+      "Last Modified": "2026-11-14T14:30:00Z"
+    },
+    {
+      "Delivery ID": "DEL-003",
+      "Material Ref": "MAT-003",
+      "Expected Date": "2026-11-24",
+      "Actual Date": "",
+      "Status": "Scheduled",
+      "Qty Received": 0,
+      "Delivery Reference": "ASN-88103",
+      "Revision": 0,
+      "Last Modified": "2026-11-13T14:30:00Z"
+    },
+    {
+      "Delivery ID": "DEL-004",
+      "Material Ref": "MAT-004",
+      "Expected Date": "2026-11-20",
+      "Actual Date": "",
+      "Status": "Scheduled",
+      "Qty Received": 0,
+      "Delivery Reference": "ASN-88104",
+      "Revision": 0,
+      "Last Modified": "2026-11-14T14:30:00Z"
+    },
+    {
+      "Delivery ID": "DEL-005",
+      "Material Ref": "MAT-005",
+      "Expected Date": "2026-11-21",
+      "Actual Date": "2026-11-13",
+      "Status": "Partial Delivery",
+      "Qty Received": 720,
+      "Delivery Reference": "ASN-88105",
+      "Revision": 0,
+      "Last Modified": "2026-11-15T14:30:00Z"
+    },
+    {
+      "Delivery ID": "DEL-006",
+      "Material Ref": "MAT-006",
+      "Expected Date": "2026-11-08",
+      "Actual Date": "2026-11-08",
+      "Status": "Delivered",
+      "Qty Received": 2400,
+      "Delivery Reference": "ASN-88106",
+      "Revision": 0,
+      "Last Modified": "2026-11-08T14:30:00Z"
+    },
+    {
+      "Delivery ID": "DEL-007",
+      "Material Ref": "AHU-4AB",
+      "Expected Date": "2026-11-25",
+      "Actual Date": "",
+      "Status": "In Transit",
+      "Qty Received": 0,
+      "Delivery Reference": "ASN-88107",
+      "Revision": 0,
+      "Last Modified": "2026-11-15T14:30:00Z"
+    },
+    {
+      "Delivery ID": "DEL-008",
+      "Material Ref": "MAT-008",
+      "Expected Date": "2026-11-12",
+      "Actual Date": "2026-11-12",
+      "Status": "Delivered",
+      "Qty Received": 1,
+      "Delivery Reference": "ASN-88108",
+      "Revision": 0,
+      "Last Modified": "2026-11-12T14:30:00Z"
+    },
+    {
+      "Delivery ID": "DEL-009",
+      "Material Ref": "MAT-009",
+      "Expected Date": "2026-11-11",
+      "Actual Date": "2026-11-11",
+      "Status": "Delivered",
+      "Qty Received": 180,
+      "Delivery Reference": "ASN-88109",
+      "Revision": 0,
+      "Last Modified": "2026-11-11T14:30:00Z"
+    },
+    {
+      "Delivery ID": "DEL-010",
+      "Material Ref": "MAT-010",
+      "Expected Date": "2026-11-06",
+      "Actual Date": "2026-11-06",
+      "Status": "Delivered",
+      "Qty Received": 1,
+      "Delivery Reference": "ASN-88110",
+      "Revision": 0,
+      "Last Modified": "2026-11-06T14:30:00Z"
+    },
+    {
+      "Delivery ID": "DEL-011",
+      "Material Ref": "MAT-011",
+      "Expected Date": "2026-11-07",
+      "Actual Date": "2026-11-07",
+      "Status": "Delivered",
+      "Qty Received": 1,
+      "Delivery Reference": "ASN-88111",
+      "Revision": 0,
+      "Last Modified": "2026-11-07T14:30:00Z"
+    },
+    {
+      "Delivery ID": "DEL-012",
+      "Material Ref": "MAT-014",
+      "Expected Date": "2026-11-25",
+      "Actual Date": "",
+      "Status": "Pending carrier confirmation",
+      "Qty Received": 0,
+      "Delivery Reference": "ASN-88112",
+      "Revision": 0,
+      "Last Modified": "2026-11-14T14:30:00Z"
+    },
+    {
+      "Delivery ID": "DEL-013",
+      "Material Ref": "PO-4471",
+      "Expected Date": "2026-11-28",
+      "Actual Date": "",
+      "Status": "Scheduled",
+      "Qty Received": 0,
+      "Delivery Reference": "ASN-88113",
+      "Revision": 0,
+      "Last Modified": "2026-11-14T14:30:00Z"
+    },
+    {
+      "Delivery ID": "DEL-014",
+      "Material Ref": "MAT-099",
+      "Expected Date": "2026-11-19",
+      "Actual Date": "",
+      "Status": "Scheduled",
+      "Qty Received": 0,
+      "Delivery Reference": "ASN-88114",
+      "Revision": 0,
+      "Last Modified": "2026-11-15T14:30:00Z"
+    },
+    {
+      "Delivery ID": "DEL-015",
+      "Material Ref": "MAT-015",
+      "Expected Date": "2026-11-14",
+      "Actual Date": "2026-11-14",
+      "Status": "Delivered",
+      "Qty Received": 420,
+      "Delivery Reference": "ASN-88115",
+      "Revision": 0,
+      "Last Modified": "2026-11-14T14:30:00Z"
+    }
+  ]
+}

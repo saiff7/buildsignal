@@ -1,0 +1,16 @@
+RFI Number,Subject,Status,Priority,Submitted Date,Due Date,Response Date,Responsible Party,Blocks Work,Related Activities,External Reference,Revision,Last Modified
+RFI-036,Device mounting heights at Level 2 open office,Closed,Normal,10/27/2026,11/03/2026,11/02/2026,Architect of Record (fictional),No,ACT-107,RL-10036,1,2026-11-02T14:30:00Z
+RFI-037,"Ceiling height clarification, Level 3 east suite",Closed,Normal,10/29/2026,11/05/2026,11/06/2026,Architect of Record (fictional),No,ACT-110,RL-10037,1,2026-11-06T14:30:00Z
+RFI-038,VAV box access clearance at Level 2 corridor,Open,Normal,11/02/2026,11/11/2026,,MEP Engineer of Record (fictional),No,ACT-122,RL-10038,0,2026-11-10T14:30:00Z
+RFI-039,RTU-1 roof curb structural support,Open,High,11/10/2026,11/22/2026,,Structural Engineer of Record (fictional),Yes,ACT-113,RL-10039,0,2026-11-13T14:30:00Z
+RFI-040,Level 3 lighting layout revision,Open,Normal,11/04/2026,11/20/2026,,Architect of Record (fictional),No,ACT-121,RL-10040,1,2026-11-10T14:30:00Z
+RFI-041,Storefront head detail at Level 1 lobby,Closed,Normal,10/22/2026,10/29/2026,10/30/2026,Architect of Record (fictional),No,ACT-112,RL-10041,1,2026-10-30T14:30:00Z
+RFI-042,AHU-4 support steel and vibration isolation conflict,Open,Critical,11/09/2026,11/17/2026,,Structural Engineer of Record (fictional),Yes,ACT-104,RL-10042,0,2026-11-14T14:30:00Z
+RFI-043,Level 5 sprinkler head layout at exposed ceiling,Closed,Normal,10/31/2026,11/07/2026,11/07/2026,Fire Protection Engineer (fictional),No,ACT-116,RL-10043,1,2026-11-07T14:30:00Z
+RFI-044,Level 5 duct routing conflict with transfer beam,Open,High,09/27/2026,11/13/2026,,MEP Engineer of Record (fictional),No,ACT-123,RL-10044,0,2026-10-07T14:30:00Z
+RFI-045,"Curtain wall embed plate conflict, north elevation",Open,Critical,11/11/2026,11/18/2026,,Curtain Wall Consultant (fictional),Yes,ACT-111,RL-10045,0,2026-11-15T14:30:00Z
+RFI-046,Level 5 receptacle layout for tenant fit-out,Open,Normal,11/12/2026,11/24/2026,,,No,ACT-124,RL-10046,0,2026-11-12T14:30:00Z
+RFI-047,Level 3 sprinkler branch routing around ductwork,Open,Normal,11/10/2026,11/22/2026,,Fire Protection Engineer (fictional),No,ACT-125,RL-10047,0,2026-11-11T14:30:00Z
+RFI-048,Level 1 slab depression for retail tile,Closed,Normal,10/25/2026,11/01/2026,11/01/2026,Structural Engineer of Record (fictional),No,ACT-117,RL-10048,1,2026-11-01T14:30:00Z
+RFI-049,Switchgear housekeeping pad dimensions,Closed,Normal,10/17/2026,10/24/2026,10/23/2026,Electrical Engineer of Record (fictional),No,ACT-119,RL-10049,1,2026-10-23T14:30:00Z
+RFI-050,Level 6 transfer beam penetration detail,Open,Normal,11/13/2026,11/26/2026,,Structural Engineer of Record (fictional),No,ACT-199,RL-10050,0,2026-11-13T14:30:00Z

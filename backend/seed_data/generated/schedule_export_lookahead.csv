@@ -1,0 +1,31 @@
+Activity ID,Description,Trade,Area Code,Company,Owner Email,Task Start,Task Finish,Actual Start,Actual Finish,Status,Priority,Schedule ID,Constraint RFIs,Revision,Last Modified
+ACT-101,Level 4 mechanical floor slab pour,Concrete,WA-L4,TP-01,l.sorensen@example.com,2026-10-17,2026-10-18,2026-10-17,2026-10-18,Complete,High,A1010,,0,2026-11-09T06:30:00Z
+ACT-102,Level 4 equipment housekeeping pads,Concrete,WA-L4,TP-01,l.sorensen@example.com,2026-11-04,2026-11-06,2026-11-04,2026-11-06,Complete,Normal,A1020,,0,2026-11-09T06:30:00Z
+ACT-103,Level 4 steel dunnage for air handling units,Structural Steel,WA-L4,TP-02,j.reyes@example.com,2026-11-07,2026-11-11,2026-11-07,2026-11-10,Complete,High,A1030,,0,2026-11-09T06:30:00Z
+ACT-104,Level 4 mechanical equipment installation (AHU-4A/4B),Mechanical,WA-L4,TP-03,j.reyes@example.com,2026-11-19,2026-11-28,,,Not Started,Critical,A1040,RFI-042,0,2026-11-09T06:30:00Z
+ACT-105,Level 3 fire sprinkler mains rough-in,Plumbing,WA-L3,TP-05,l.sorensen@example.com,2026-11-01,2026-11-13,2026-11-01,2026-11-13,Complete,Normal,A1050,,0,2026-11-09T06:30:00Z
+ACT-106,Level 4 ductwork mains and VAV connections,Mechanical,WA-L4,TP-03,j.reyes@example.com,2026-11-29,2026-12-06,,,Not Started,High,A1060,,0,2026-11-09T06:30:00Z
+ACT-107,Level 2 electrical branch circuit rough-in,Electrical,WA-L2,TP-04,h.cole@example.com,2026-11-17,2026-11-24,,,Not Started,Normal,A1070,,0,2026-11-09T06:30:00Z
+ACT-108,Level 2 domestic water and waste rough-in,Plumbing,WA-L2,TP-05,l.sorensen@example.com,2026-11-18,2026-11-25,,,Not Started,Normal,A1080,,0,2026-11-09T06:30:00Z
+ACT-109,Level 3 in-wall plumbing rough-in,Plumbing,WA-L3,TP-05,l.sorensen@example.com,2026-11-17,2026-11-23,,,Not Started,Normal,A1090,,0,2026-11-09T06:30:00Z
+ACT-110,Level 3 gypsum board hang (east office suite),Drywall,WA-L3,TP-06,p.natarajan@example.com,2026-11-21,2026-11-28,,,Not Started,High,A1100,,0,2026-11-09T06:30:00Z
+ACT-111,"North elevation curtain wall units, Levels 4-6",Curtain Wall,WA-EXT,TP-07,h.cole@example.com,2026-11-20,2026-12-01,,,Not Started,Critical,A1110,,0,2026-11-09T06:30:00Z
+ACT-112,Level 1 lobby storefront framing,Curtain Wall,WA-L1,TP-07,l.sorensen@example.com,2026-11-22,2026-11-30,,,Not Started,High,A1120,,0,2026-11-09T06:30:00Z
+ACT-113,Roof RTU-1 setting and curb connection,Mechanical,WA-ROOF,TP-03,j.reyes@example.com,2026-12-01,2026-12-03,,,Not Started,High,A1130,,0,2026-11-09T06:30:00Z
+ACT-114,Level 4 feeders to mechanical equipment,Electrical,WA-L4,TP-04,h.cole@example.com,2026-11-30,2026-12-05,,,Not Started,Normal,A1140,,0,2026-11-09T06:30:00Z
+ACT-115,Level 5 metal stud framing,Drywall,WA-L5,TP-06,p.natarajan@example.com,2026-11-18,2026-11-24,,,Not Started,Normal,A1150,,0,2026-11-09T06:30:00Z
+ACT-116,Level 5 fire sprinkler branch lines,Plumbing,WA-L5,TP-05,,2026-11-25,2026-12-01,,,Not Started,Normal,A1160,,0,2026-11-09T06:30:00Z
+ACT-117,Level 1 retail slab-on-grade infill pour,Concrete,WA-L1,TP-01,l.sorensen@example.com,2026-11-24,2026-11-22,,,Not Started,High,A1170,,0,2026-11-09T06:30:00Z
+ACT-118,Level 2 ceiling close-in (east),Drywall,WA-L2,TP-06,p.natarajan@example.com,2026-11-25,2026-11-30,,,Not Started,High,A1180,,0,2026-11-09T06:30:00Z
+ACT-119,Basement main switchgear setting,Electrical,WA-B1,TP-04,h.cole@example.com,2026-11-23,2026-11-26,,,Not Started,Critical,A1190,,0,2026-11-09T06:30:00Z
+ACT-120,Level 1 retail demising walls,Drywall,WA-L1,TP-06,p.natarajan@example.com,2026-11-27,2026-12-04,,,Not Started,Normal,A1200,,0,2026-11-09T06:30:00Z
+ACT-121,Level 3 lighting rough-in,Electrical,WA-L3,TP-04,h.cole@example.com,2026-11-22,2026-11-29,,,Not Started,Normal,A1210,,0,2026-11-09T06:30:00Z
+ACT-122,Level 2 VAV box installation,Mechanical,WA-L2,TP-03,j.reyes@example.com,2026-11-20,2026-11-26,,,Not Started,Normal,A1220,,0,2026-11-09T06:30:00Z
+ACT-123,Level 5 ductwork rough-in,Mechanical,WA-L5,TP-03,j.reyes@example.com,2026-11-24,2026-12-02,,,Not Started,Normal,A1230,,0,2026-11-09T06:30:00Z
+ACT-124,Level 5 electrical rough-in,Electrical,WA-L5,TP-04,,2026-11-26,2026-12-03,,,Not Started,Normal,A1240,,0,2026-11-09T06:30:00Z
+ACT-125,Level 3 fire sprinkler branch lines,Plumbing,WA-L3,TP-05,l.sorensen@example.com,2026-11-19,2026-11-25,,,Not Started,Normal,A1250,,0,2026-11-09T06:30:00Z
+ACT-126,Level 5 spray-applied fireproofing,Fireproofing,WA-L5,TP-08,p.natarajan@example.com,2026-11-21,2026-11-27,,,Not Started,High,A1260,,0,2026-11-09T06:30:00Z
+ACT-127,Level 4 mechanical room firestopping,Fireproofing,WA-L4,TP-05,,2026-11-29,2026-12-02,,,Not Started,Normal,A1270,,0,2026-11-09T06:30:00Z
+ACT-128,Elevator 1 hoistway rail installation,Elevator,WA-B1,,k.brennan@example.com,2026-11-28,2026-12-06,,,Not Started,High,A1280,RFI-061,0,2026-11-09T06:30:00Z
+ACT-129,Level 5 layout and survey control,General Conditions,WA-L5,,t.okafor@example.com,2026-11-17,2026-11-18,,,Not Started,Normal,A1290,,0,2026-11-09T06:30:00Z
+ACT-130,Level 2 panelboard installation,Electrical,WA-L2,TP-04,h.cole@example.com,2026-12-02,2026-12-04,,,Not Started,Normal,A1300,,0,2026-11-09T06:30:00Z
