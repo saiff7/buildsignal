@@ -26,3 +26,6 @@ frontend/playwright-report/
 .vscode/
 .claude/
 frontend/tsconfig.tsbuildinfo
+
+# Azure deployment package
+dist-azure/

@@ -148,6 +148,7 @@ export interface LinkInfo {
 export interface SystemInfo {
   app: string;
   version: string;
+  environment: string;
   reference_date: string;
   lookahead_weeks: number;
   database: string;

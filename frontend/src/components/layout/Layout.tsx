@@ -119,6 +119,11 @@ export default function Layout() {
             </select>
           </div>
         </header>
+        {system && system.environment !== "local" && (
+          <div role="note" className="border-b border-risk/30 bg-risk-bg px-4 py-1.5 text-center text-xs text-ink lg:px-6">
+            Public demo · all data is fictional · changes are temporary and reset automatically · simulated users, no login
+          </div>
+        )}
         <main key={loc.pathname} className="mx-auto w-full max-w-[1440px] flex-1 px-4 py-6 lg:px-6">
           <Outlet />
         </main>

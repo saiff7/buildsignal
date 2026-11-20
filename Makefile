@@ -7,7 +7,7 @@ FRONTEND := frontend
 UV := uv run --directory $(BACKEND)
 API_PORT ?= 8000
 
-.PHONY: help install init seed backend frontend dev build serve test test-backend lint format evaluate evaluate-ai \
+.PHONY: help install init seed backend frontend dev build serve test test-backend lint format evaluate evaluate-ai azure-package \
         verify-audit reset-demo e2e export-scenarios clean
 
 help: ## Show available commands
@@ -74,5 +74,8 @@ export-scenarios: ## Export golden scenarios (inputs + expectations) to backend/
 e2e: ## Playwright UI tests (requires `make serve` running and `npx playwright install chromium` once)
 	cd $(FRONTEND) && npx playwright test
 
+azure-package: ## Build dist-azure/buildsignal-azure.zip for Azure App Service (Free F1)
+	./deploy/azure/build_package.sh
+
 clean: ## Remove build artefacts (keeps the database)
-	rm -rf $(FRONTEND)/dist $(BACKEND)/.pytest_cache $(BACKEND)/.ruff_cache
+	rm -rf $(FRONTEND)/dist dist-azure $(BACKEND)/.pytest_cache $(BACKEND)/.ruff_cache

@@ -64,3 +64,26 @@ make verify-audit   # recompute the audit hash chain
 make evaluate       # rule-engine + seed ground-truth evaluation (non-zero exit on failure or false clear)
 make test           # backend tests + frontend production build
 ```
+
+## Azure App Service — Free F1 (public demo)
+
+The public demo runs on the **Free F1** Linux App Service plan, which has a hard quota (60 CPU minutes a day, 1 GB RAM) and stops at its limit instead of billing. Nothing else is created: no container registry, Application Insights, Log Analytics, storage account or database service.
+
+```bash
+make azure-package                                   # builds dist-azure/buildsignal-azure.zip (UI pre-built)
+APP_NAME=buildsignal-<unique> ./deploy/azure/deploy_f1.sh
+```
+
+`deploy_f1.sh` creates a resource group, an F1 plan (it aborts if the plan is any other SKU) and a Python 3.12 web app, sets the configuration below, and zip-deploys. Azure installs `requirements.txt` during deployment (pandas and numpy are omitted because the application never imports them).
+
+| Setting | Value | Why |
+|---|---|---|
+| Startup command | `bash backend/scripts/azure_startup.sh` | migrate + seed (idempotent), then uvicorn on `$PORT` |
+| `BUILDSIGNAL_SERVE_FRONTEND` | `true` | one process serves the UI and the API |
+| `BUILDSIGNAL_DATABASE_URL` | `sqlite:////tmp/buildsignal/buildsignal.db` | fast local disk; the demo **resets to the fictional seed** whenever Azure restarts the app |
+| `BUILDSIGNAL_AI_ENABLED` | `false` | Ollama only runs on a local machine; the app degrades gracefully |
+| `BUILDSIGNAL_MAX_UPLOAD_MB` | `2` | smaller public upload limit |
+| `BUILDSIGNAL_ENVIRONMENT` | `azure-demo` | shows a "public demo · fictional data · resets automatically" banner |
+| HTTPS only / FTPS disabled | on / off | basic hardening |
+
+Expect a slow first page load after idle (F1 has no "Always On"). Remove everything with `az group delete -n buildsignal-rg`.
