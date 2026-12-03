@@ -1,5 +1,7 @@
 # BuildSignal
 
+**Construction teams miss open RFIs, late submittals and slipped deliveries hiding behind a "ready" schedule. BuildSignal ingests those exports, links them to schedule activities and checks them with 52 versioned rules. Result: 71/71 evaluation scenarios pass with 0 false clears.**
+
 [![CI](https://github.com/saiff7/buildsignal/actions/workflows/ci.yml/badge.svg)](https://github.com/saiff7/buildsignal/actions/workflows/ci.yml)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-SQLAlchemy%202-009688)
